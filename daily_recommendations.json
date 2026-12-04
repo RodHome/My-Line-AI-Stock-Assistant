@@ -44,6 +44,28 @@
         "first_entry_price": 143.5
     },
     {
+        "date": "2026-12-04",
+        "code": "3661",
+        "name": "世芯-KY",
+        "exchange": "上市",
+        "sector": "半導體業",
+        "price": 4220.0,
+        "turnover": 26870969565.0,
+        "chips_display": "2930張 (123.6億)",
+        "buy_value": 12364600000.0,
+        "yoy": 515.81,
+        "tag": "外資大買",
+        "debug_info": {
+            "this_rev": 10260317000,
+            "last_rev": 1666156000,
+            "this_period": "2026/10",
+            "last_period": "2025/10",
+            "formula": "(10260317000 - 1666156000) / 1666156000"
+        },
+        "first_entry_date": "2026-08-07",
+        "first_entry_price": 3715.0
+    },
+    {
         "date": "2026-12-03",
         "code": "2313",
         "name": "華通",
@@ -111,28 +133,6 @@
     },
     {
         "date": "2026-12-03",
-        "code": "3661",
-        "name": "世芯-KY",
-        "exchange": "上市",
-        "sector": "半導體業",
-        "price": 4200.0,
-        "turnover": 11367670995.0,
-        "chips_display": "1748張 (73.4億)",
-        "buy_value": 7341600000.0,
-        "yoy": 515.81,
-        "tag": "外資大買",
-        "debug_info": {
-            "this_rev": 10260317000,
-            "last_rev": 1666156000,
-            "this_period": "2026/10",
-            "last_period": "2025/10",
-            "formula": "(10260317000 - 1666156000) / 1666156000"
-        },
-        "first_entry_date": "2026-08-07",
-        "first_entry_price": 3715.0
-    },
-    {
-        "date": "2026-12-03",
         "code": "3711",
         "name": "日月光投控",
         "exchange": "上市",
@@ -176,6 +176,50 @@
         "first_entry_price": 1605.0
     },
     {
+        "date": "2026-12-04",
+        "code": "2412",
+        "name": "中華電",
+        "exchange": "上市",
+        "sector": "通信網路業",
+        "price": 161.0,
+        "turnover": 3296114010.0,
+        "chips_display": "39902張 (64.2億)",
+        "buy_value": 6424222000.0,
+        "yoy": 13.45,
+        "tag": "投信作帳",
+        "debug_info": {
+            "this_rev": 23747731000,
+            "last_rev": 20932738000,
+            "this_period": "2026/10",
+            "last_period": "2025/10",
+            "formula": "(23747731000 - 20932738000) / 20932738000"
+        },
+        "first_entry_date": "2026-09-11",
+        "first_entry_price": 140.5
+    },
+    {
+        "date": "2026-12-04",
+        "code": "3443",
+        "name": "創意",
+        "exchange": "上市",
+        "sector": "半導體業",
+        "price": 6730.0,
+        "turnover": 26068817230.0,
+        "chips_display": "829張 (55.8億)",
+        "buy_value": 5579170000.0,
+        "yoy": 126.96,
+        "tag": "投信作帳",
+        "debug_info": {
+            "this_rev": 8433103000,
+            "last_rev": 3715719000,
+            "this_period": "2026/10",
+            "last_period": "2025/10",
+            "formula": "(8433103000 - 3715719000) / 3715719000"
+        },
+        "first_entry_date": "2026-03-19",
+        "first_entry_price": 2610.0
+    },
+    {
         "date": "2026-12-03",
         "code": "2317",
         "name": "鴻海",
@@ -196,28 +240,6 @@
         },
         "first_entry_date": "2026-04-14",
         "first_entry_price": 207.5
-    },
-    {
-        "date": "2026-11-26",
-        "code": "2412",
-        "name": "中華電",
-        "exchange": "上市",
-        "sector": "通信網路業",
-        "price": 166.5,
-        "turnover": 8910159706.0,
-        "chips_display": "30589張 (50.9億)",
-        "buy_value": 5093068500.0,
-        "yoy": 13.45,
-        "tag": "投信作帳",
-        "debug_info": {
-            "this_rev": 23747731000,
-            "last_rev": 20932738000,
-            "this_period": "2026/10",
-            "last_period": "2025/10",
-            "formula": "(23747731000 - 20932738000) / 20932738000"
-        },
-        "first_entry_date": "2026-09-11",
-        "first_entry_price": 140.5
     },
     {
         "date": "2026-12-01",
@@ -638,28 +660,6 @@
         "first_entry_price": 111.0
     },
     {
-        "date": "2026-10-15",
-        "code": "2884",
-        "name": "玉山金",
-        "exchange": "上市",
-        "sector": "金融保險業",
-        "price": 48.8,
-        "turnover": 3073178877.0,
-        "chips_display": "41685張 (20.3億)",
-        "buy_value": 2034228000.0,
-        "yoy": 19.29,
-        "tag": "外資大買",
-        "debug_info": {
-            "this_rev": 9839301000,
-            "last_rev": 8248345000,
-            "this_period": "2026/8",
-            "last_period": "2025/8",
-            "formula": "(9839301000 - 8248345000) / 8248345000"
-        },
-        "first_entry_date": "2026-06-04",
-        "first_entry_price": 33.45
-    },
-    {
         "date": "2026-11-23",
         "code": "2383",
         "name": "台光電",
@@ -968,23 +968,23 @@
         "first_entry_price": 272.5
     },
     {
-        "date": "2026-10-27",
+        "date": "2026-12-04",
         "code": "3529",
         "name": "力旺",
         "exchange": "上櫃",
         "sector": "半導體業",
-        "price": 2515.0,
-        "turnover": 2382625000.0,
-        "chips_display": "605張 (15.2億)",
-        "buy_value": 1521575000.0,
-        "yoy": 13.47,
-        "tag": "外資大買",
+        "price": 2595.0,
+        "turnover": 692865000.0,
+        "chips_display": "621張 (16.1億)",
+        "buy_value": 1611495000.0,
+        "yoy": 16.61,
+        "tag": "投信作帳",
         "debug_info": {
-            "this_rev": 177406000,
-            "last_rev": 156346000,
-            "this_period": "2026/9",
-            "last_period": "2025/9",
-            "formula": "(177406000 - 156346000) / 156346000"
+            "this_rev": 726073000,
+            "last_rev": 622668000,
+            "this_period": "2026/10",
+            "last_period": "2025/10",
+            "formula": "(726073000 - 622668000) / 622668000"
         },
         "first_entry_date": "2026-10-27",
         "first_entry_price": 2515.0
@@ -1076,6 +1076,28 @@
         },
         "first_entry_date": "2026-07-17",
         "first_entry_price": 36.0
+    },
+    {
+        "date": "2026-12-04",
+        "code": "2049",
+        "name": "上銀",
+        "exchange": "上市",
+        "sector": "電機機械",
+        "price": 309.0,
+        "turnover": 2845593075.0,
+        "chips_display": "4737張 (14.6億)",
+        "buy_value": 1463733000.0,
+        "yoy": 35.66,
+        "tag": "外資大買",
+        "debug_info": {
+            "this_rev": 2850292000,
+            "last_rev": 2101129000,
+            "this_period": "2026/10",
+            "last_period": "2025/10",
+            "formula": "(2850292000 - 2101129000) / 2101129000"
+        },
+        "first_entry_date": "2026-12-04",
+        "first_entry_price": 309.0
     },
     {
         "date": "2026-10-29",
@@ -1430,6 +1452,28 @@
         "first_entry_price": 8010.0
     },
     {
+        "date": "2026-12-04",
+        "code": "4576",
+        "name": "大銀微系統",
+        "exchange": "上市",
+        "sector": "電機機械",
+        "price": 237.0,
+        "turnover": 2998999119.0,
+        "chips_display": "4408張 (10.4億)",
+        "buy_value": 1044696000.0,
+        "yoy": 68.75,
+        "tag": "外資大買",
+        "debug_info": {
+            "this_rev": 410282000,
+            "last_rev": 243136000,
+            "this_period": "2026/10",
+            "last_period": "2025/10",
+            "formula": "(410282000 - 243136000) / 243136000"
+        },
+        "first_entry_date": "2026-12-02",
+        "first_entry_price": 223.0
+    },
+    {
         "date": "2026-11-24",
         "code": "2610",
         "name": "華航",
@@ -1672,6 +1716,28 @@
         "first_entry_price": 50.6
     },
     {
+        "date": "2026-12-04",
+        "code": "3029",
+        "name": "零壹",
+        "exchange": "上市",
+        "sector": "資訊服務業",
+        "price": 151.5,
+        "turnover": 2291588254.0,
+        "chips_display": "5525張 (8.4億)",
+        "buy_value": 837037500.0,
+        "yoy": 91.13,
+        "tag": "外資大買",
+        "debug_info": {
+            "this_rev": 3918233000,
+            "last_rev": 2050062000,
+            "this_period": "2026/10",
+            "last_period": "2025/10",
+            "formula": "(3918233000 - 2050062000) / 2050062000"
+        },
+        "first_entry_date": "2026-12-04",
+        "first_entry_price": 151.5
+    },
+    {
         "date": "2026-10-18",
         "code": "6187",
         "name": "萬潤",
@@ -1692,6 +1758,28 @@
         },
         "first_entry_date": "2026-10-12",
         "first_entry_price": 1675.0
+    },
+    {
+        "date": "2026-12-04",
+        "code": "6526",
+        "name": "達發",
+        "exchange": "上市",
+        "sector": "半導體業",
+        "price": 755.0,
+        "turnover": 3547447807.0,
+        "chips_display": "1055張 (8.0億)",
+        "buy_value": 796525000.0,
+        "yoy": 55.96,
+        "tag": "外資大買",
+        "debug_info": {
+            "this_rev": 2353695000,
+            "last_rev": 1509138000,
+            "this_period": "2026/10",
+            "last_period": "2025/10",
+            "formula": "(2353695000 - 1509138000) / 1509138000"
+        },
+        "first_entry_date": "2026-12-04",
+        "first_entry_price": 755.0
     },
     {
         "date": "2026-11-11",
@@ -1802,28 +1890,6 @@
         },
         "first_entry_date": "2026-11-17",
         "first_entry_price": 56.6
-    },
-    {
-        "date": "2026-12-02",
-        "code": "3443",
-        "name": "創意",
-        "exchange": "上市",
-        "sector": "半導體業",
-        "price": 6380.0,
-        "turnover": 30003880000.0,
-        "chips_display": "109張 (7.0億)",
-        "buy_value": 695420000.0,
-        "yoy": 126.96,
-        "tag": "外資大買",
-        "debug_info": {
-            "this_rev": 8433103000,
-            "last_rev": 3715719000,
-            "this_period": "2026/10",
-            "last_period": "2025/10",
-            "formula": "(8433103000 - 3715719000) / 3715719000"
-        },
-        "first_entry_date": "2026-03-19",
-        "first_entry_price": 2610.0
     },
     {
         "date": "2026-12-02",
@@ -2090,6 +2156,28 @@
         "first_entry_price": 278.0
     },
     {
+        "date": "2026-12-04",
+        "code": "6213",
+        "name": "聯茂",
+        "exchange": "上市",
+        "sector": "電子零組件業",
+        "price": 586.0,
+        "turnover": 30693924232.0,
+        "chips_display": "897張 (5.3億)",
+        "buy_value": 525642000.0,
+        "yoy": 113.24,
+        "tag": "外資大買",
+        "debug_info": {
+            "this_rev": 6390225000,
+            "last_rev": 2996744000,
+            "this_period": "2026/11",
+            "last_period": "2025/11",
+            "formula": "(6390225000 - 2996744000) / 2996744000"
+        },
+        "first_entry_date": "2026-12-04",
+        "first_entry_price": 586.0
+    },
+    {
         "date": "2026-10-19",
         "code": "4927",
         "name": "泰鼎-KY",
@@ -2266,6 +2354,28 @@
         "first_entry_price": 399.5
     },
     {
+        "date": "2026-12-04",
+        "code": "7765",
+        "name": "中華資安",
+        "exchange": "上市",
+        "sector": "數位雲端",
+        "price": 405.5,
+        "turnover": 1614060182.0,
+        "chips_display": "968張 (3.9億)",
+        "buy_value": 392524000.0,
+        "yoy": 32.21,
+        "tag": "外資大買",
+        "debug_info": {
+            "this_rev": 191246000,
+            "last_rev": 144656000,
+            "this_period": "2026/10",
+            "last_period": "2025/10",
+            "formula": "(191246000 - 144656000) / 144656000"
+        },
+        "first_entry_date": "2026-12-04",
+        "first_entry_price": 405.5
+    },
+    {
         "date": "2026-11-01",
         "code": "2615",
         "name": "萬海",
@@ -2308,6 +2418,28 @@
         },
         "first_entry_date": "2026-10-02",
         "first_entry_price": 553.0
+    },
+    {
+        "date": "2026-12-04",
+        "code": "3714",
+        "name": "富采",
+        "exchange": "上市",
+        "sector": "光電業",
+        "price": 86.5,
+        "turnover": 893331113.0,
+        "chips_display": "4472張 (3.9億)",
+        "buy_value": 386828000.0,
+        "yoy": 16.81,
+        "tag": "外資大買",
+        "debug_info": {
+            "this_rev": 1974716000,
+            "last_rev": 1690582000,
+            "this_period": "2026/10",
+            "last_period": "2025/10",
+            "formula": "(1974716000 - 1690582000) / 1690582000"
+        },
+        "first_entry_date": "2026-12-04",
+        "first_entry_price": 86.5
     },
     {
         "date": "2026-11-17",
@@ -2464,26 +2596,26 @@
         "first_entry_price": 157.0
     },
     {
-        "date": "2026-12-02",
-        "code": "4576",
-        "name": "大銀微系統",
-        "exchange": "上市",
-        "sector": "電機機械",
-        "price": 223.0,
-        "turnover": 1467258500.0,
-        "chips_display": "1486張 (3.3億)",
-        "buy_value": 331378000.0,
-        "yoy": 68.75,
-        "tag": "外資大買",
+        "date": "2026-12-04",
+        "code": "5274",
+        "name": "信驊",
+        "exchange": "上櫃",
+        "sector": "半導體業",
+        "price": 12135.0,
+        "turnover": 12881990000.0,
+        "chips_display": "28張 (3.4億)",
+        "buy_value": 339780000.0,
+        "yoy": 150.69,
+        "tag": "投信作帳",
         "debug_info": {
-            "this_rev": 410282000,
-            "last_rev": 243136000,
-            "this_period": "2026/10",
-            "last_period": "2025/10",
-            "formula": "(410282000 - 243136000) / 243136000"
+            "this_rev": 2106515000,
+            "last_rev": 840288000,
+            "this_period": "2026/11",
+            "last_period": "2025/11",
+            "formula": "(2106515000 - 840288000) / 840288000"
         },
-        "first_entry_date": "2026-12-02",
-        "first_entry_price": 223.0
+        "first_entry_date": "2026-12-04",
+        "first_entry_price": 12135.0
     },
     {
         "date": "2026-11-19",
@@ -2506,6 +2638,28 @@
         },
         "first_entry_date": "2026-11-19",
         "first_entry_price": 290.5
+    },
+    {
+        "date": "2026-12-04",
+        "code": "3035",
+        "name": "智原",
+        "exchange": "上市",
+        "sector": "半導體業",
+        "price": 186.5,
+        "turnover": 4877872731.0,
+        "chips_display": "1740張 (3.2億)",
+        "buy_value": 324510000.0,
+        "yoy": 48.89,
+        "tag": "外資大買",
+        "debug_info": {
+            "this_rev": 1241078000,
+            "last_rev": 833549000,
+            "this_period": "2026/10",
+            "last_period": "2025/10",
+            "formula": "(1241078000 - 833549000) / 833549000"
+        },
+        "first_entry_date": "2026-12-04",
+        "first_entry_price": 186.5
     },
     {
         "date": "2026-11-17",
@@ -2550,6 +2704,28 @@
         },
         "first_entry_date": "2026-12-02",
         "first_entry_price": 688.0
+    },
+    {
+        "date": "2026-12-04",
+        "code": "4919",
+        "name": "新唐",
+        "exchange": "上市",
+        "sector": "半導體業",
+        "price": 107.5,
+        "turnover": 1496657919.0,
+        "chips_display": "2817張 (3.0億)",
+        "buy_value": 302827500.0,
+        "yoy": 17.72,
+        "tag": "外資大買",
+        "debug_info": {
+            "this_rev": 2695604000,
+            "last_rev": 2289904000,
+            "this_period": "2026/10",
+            "last_period": "2025/10",
+            "formula": "(2695604000 - 2289904000) / 2289904000"
+        },
+        "first_entry_date": "2026-12-04",
+        "first_entry_price": 107.5
     },
     {
         "date": "2026-11-19",
