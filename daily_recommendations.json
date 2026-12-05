@@ -44,7 +44,7 @@
         "first_entry_price": 143.5
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "3661",
         "name": "世芯-KY",
         "exchange": "上市",
@@ -176,7 +176,7 @@
         "first_entry_price": 1605.0
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "2412",
         "name": "中華電",
         "exchange": "上市",
@@ -198,7 +198,7 @@
         "first_entry_price": 140.5
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "3443",
         "name": "創意",
         "exchange": "上市",
@@ -968,7 +968,7 @@
         "first_entry_price": 272.5
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "3529",
         "name": "力旺",
         "exchange": "上櫃",
@@ -1078,7 +1078,7 @@
         "first_entry_price": 36.0
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "2049",
         "name": "上銀",
         "exchange": "上市",
@@ -1452,7 +1452,7 @@
         "first_entry_price": 8010.0
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "4576",
         "name": "大銀微系統",
         "exchange": "上市",
@@ -1716,7 +1716,7 @@
         "first_entry_price": 50.6
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "3029",
         "name": "零壹",
         "exchange": "上市",
@@ -1760,7 +1760,7 @@
         "first_entry_price": 1675.0
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "6526",
         "name": "達發",
         "exchange": "上市",
@@ -2156,7 +2156,7 @@
         "first_entry_price": 278.0
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "6213",
         "name": "聯茂",
         "exchange": "上市",
@@ -2354,7 +2354,7 @@
         "first_entry_price": 399.5
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "7765",
         "name": "中華資安",
         "exchange": "上市",
@@ -2420,7 +2420,7 @@
         "first_entry_price": 553.0
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "3714",
         "name": "富采",
         "exchange": "上市",
@@ -2596,7 +2596,7 @@
         "first_entry_price": 157.0
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "5274",
         "name": "信驊",
         "exchange": "上櫃",
@@ -2640,7 +2640,7 @@
         "first_entry_price": 290.5
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "3035",
         "name": "智原",
         "exchange": "上市",
@@ -2706,7 +2706,7 @@
         "first_entry_price": 688.0
     },
     {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "code": "4919",
         "name": "新唐",
         "exchange": "上市",
@@ -2715,14 +2715,14 @@
         "turnover": 1496657919.0,
         "chips_display": "2817張 (3.0億)",
         "buy_value": 302827500.0,
-        "yoy": 17.72,
+        "yoy": 44.0,
         "tag": "外資大買",
         "debug_info": {
-            "this_rev": 2695604000,
-            "last_rev": 2289904000,
-            "this_period": "2026/10",
-            "last_period": "2025/10",
-            "formula": "(2695604000 - 2289904000) / 2289904000"
+            "this_rev": 3301701000,
+            "last_rev": 2292898000,
+            "this_period": "2026/11",
+            "last_period": "2025/11",
+            "formula": "(3301701000 - 2292898000) / 2292898000"
         },
         "first_entry_date": "2026-12-04",
         "first_entry_price": 107.5
